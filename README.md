@@ -57,7 +57,7 @@ This project helped improve my understanding of:
 ## Future Enhancements
 
 - Implement a property booking and reservation system.
-- Integrate online payment functionality.
+- Integrate AI functionality.
 - Add advanced search filters and sorting options.
 - Improve user profiles and account management.
 - Enhance the user interface and mobile responsiveness.
